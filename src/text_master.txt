@@ -1,0 +1,2 @@
+It is in a working dir? 
+Hello from the file which's in MASTER!!!
